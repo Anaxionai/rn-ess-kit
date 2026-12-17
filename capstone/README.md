@@ -24,17 +24,25 @@ Your mentor reads `## Product` and `## Hard rule` with you and checks four thing
 
 Then you write `Approved by <name> on <date>` under `## Product`. A brief or pitch can change on day 1; after that, change the plan only with your mentor, and say why in `PROGRESS.md`.
 
-### Pitching your own app
+### Your own idea: the 11 rules
 
-Welcome, if it keeps these limits:
+You may build your own idea instead of a brief, if it keeps **all** of these rules:
 
-- one hard rule like the briefs' rules: something that must **always** be true and that a test can break on purpose;
-- a core of at most the number of Must stories your task brief gives;
-- Android phone and the browser only (no iOS), and the free Spark plan only: **no file or photo uploads, no Cloud Functions, no server push, no phone-number sign-in, no paid API**;
-- no personal data beyond a name and an email, and nothing about health records, money accounts or children;
-- only ideas the course taught, or one small new package your mentor agrees to.
+1. **You can say who it is for**, in one sentence.
+2. **It has 1 or 2 kinds of user.** Say what each one needs.
+3. **It has one hard rule**, like the briefs' rules: something that must always be true, and that a test can try to break.
+4. **At most 6 Must stories.** More ideas go under Nice.
+5. **3 to 5 screens.**
+6. **About 11 hours** for tasks 05 to 08. Cut stories until the Build plan fits.
+7. **Only the tools this course taught**, or one small free package your mentor agrees to. Android phone and the browser only, no iOS.
+8. **Free tools only.** The free Spark plan is the limit: no file or photo uploads, no Cloud Functions, no server push, no phone-number sign-in, no paid API, and nothing that asks for a payment card.
+9. **Made-up data only.** Never real people's data, and nothing about health records, money accounts or children. With Firestore sign-in, a name and an email of a test user are enough.
+10. **Your own idea.** Not a copy of a course project (the tip calculator, HabitLoop, BookShelf, ShopList) or of a tutorial.
+11. **Your mentor approves it in writing before task 05.**
 
-If in doubt, take a brief: the briefs are sized for the week.
+In `PLAN.md`, write "Own pitch" and fill in `## Own idea check`: the numbers 1 to 11, each with one sentence that shows how your idea meets the rule. Then show your mentor. They approve it with you, and you write `Approved by <name> on <date>` under `## Product`.
+
+**No approval by the end of day 1? Take a kit brief.** The briefs are already the right size, and you can still make one yours with your own users and stories.
 
 ## The files in `capstone/`
 
